@@ -1,7 +1,6 @@
 # Sentiment Analysis of Amazon Reviews
 
 **Dataset Used:** [https://www.kaggle.com/datasets/bittlingmayer/amazonreviews](https://www.kaggle.com/datasets/bittlingmayer/amazonreviews) <br />
-**Link to the Web App:** [https://product-sentiment-analysis.netlify.app/](https://product-sentiment-analysis.netlify.app/)
 
 ### Contributors ###
 * [Viraj Patidar](https://github.com/VirajPatidar)
